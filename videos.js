@@ -961,5 +961,50 @@ window.MEGURI_VIDEOS = [
     "youtubeUrl": "https://www.youtube.com/watch?v=ItR8yzVT_g0",
     "note": "YouTubeチャンネルから自動追加",
     "date": "2026-11-27"
+  },
+  {
+    "member": "110",
+    "name": "メンバー110",
+    "series": "第2弾",
+    "title": "セルトークって",
+    "youtubeUrl": "https://www.youtube.com/watch?v=RFbdSW6W6S4",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-11-28"
+  },
+  {
+    "member": "111",
+    "name": "メンバー111",
+    "series": "第2弾",
+    "title": "「一括で」としか言えない人の、意外な心の7つの特徴",
+    "youtubeUrl": "https://www.youtube.com/watch?v=M8Lp0bl44JU",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-11-28"
+  },
+  {
+    "member": "112",
+    "name": "メンバー112",
+    "series": "第2弾",
+    "title": "何にもワクワクしない人へ。人生が色を失う理由と、取り戻す4つの方法",
+    "youtubeUrl": "https://www.youtube.com/watch?v=LuNy3L7qSNE",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-11-28"
+  },
+  {
+    "member": "113",
+    "name": "メンバー113",
+    "series": "第2弾",
+    "title": "巡り祭　ゲスト　あさみん　あの山ちゃんが帯に！！",
+    "youtubeUrl": "https://www.youtube.com/watch?v=p8UJIZawcfw",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-11-28"
+  },
+  {
+    "member": "114",
+    "name": "メンバー114",
+    "series": "第2弾",
+    "title": "セルフトークって",
+    "youtubeUrl": "https://www.youtube.com/watch?v=G5RSIS6MgLs",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-11-28"
   }
 ];
