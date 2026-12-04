@@ -1141,5 +1141,23 @@ window.MEGURI_VIDEOS = [
     "youtubeUrl": "https://www.youtube.com/watch?v=Cw4_N4mN9Ug",
     "note": "YouTubeチャンネルから自動追加",
     "date": "2026-12-03"
+  },
+  {
+    "member": "130",
+    "name": "メンバー130",
+    "series": "第2弾",
+    "title": "巡り祭　人生が巡りだす秘訣とは？　ゲスト岩崎ひろこさん",
+    "youtubeUrl": "https://www.youtube.com/watch?v=FR0dRtSabwI",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-03"
+  },
+  {
+    "member": "131",
+    "name": "メンバー131",
+    "series": "第2弾",
+    "title": "ひとりで暮らす女性は、なぜ落ち着いて見えるのか。足りないのではなく、満たされている3つの理由",
+    "youtubeUrl": "https://www.youtube.com/watch?v=ahbwawy5NHI",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-03"
   }
 ];
