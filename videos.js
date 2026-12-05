@@ -1159,5 +1159,14 @@ window.MEGURI_VIDEOS = [
     "youtubeUrl": "https://www.youtube.com/watch?v=ahbwawy5NHI",
     "note": "YouTubeチャンネルから自動追加",
     "date": "2026-12-03"
+  },
+  {
+    "member": "132",
+    "name": "メンバー132",
+    "series": "第2弾",
+    "title": "内向的な人の4つのタイプ。「ひとりになりたい」理由で、あなたの型がわかる",
+    "youtubeUrl": "https://www.youtube.com/watch?v=IjPJu2t_sr8",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-04"
   }
 ];
