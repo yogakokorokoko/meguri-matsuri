@@ -1168,5 +1168,23 @@ window.MEGURI_VIDEOS = [
     "youtubeUrl": "https://www.youtube.com/watch?v=IjPJu2t_sr8",
     "note": "YouTubeチャンネルから自動追加",
     "date": "2026-12-04"
+  },
+  {
+    "member": "133",
+    "name": "メンバー133",
+    "series": "第2弾",
+    "title": "［ノーカット版］　マツダミヒロさんの魅力大公開！！",
+    "youtubeUrl": "https://www.youtube.com/watch?v=lVhzsJysOjQ",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-05"
+  },
+  {
+    "member": "134",
+    "name": "メンバー134",
+    "series": "第2弾",
+    "title": "職場で距離を置く人の心理6つ。冷たいのではなく、やさしい理由があった",
+    "youtubeUrl": "https://www.youtube.com/watch?v=G_iQZByBHe8",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-05"
   }
 ];
