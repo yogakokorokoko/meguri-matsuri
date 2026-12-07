@@ -1186,5 +1186,50 @@ window.MEGURI_VIDEOS = [
     "youtubeUrl": "https://www.youtube.com/watch?v=G_iQZByBHe8",
     "note": "YouTubeチャンネルから自動追加",
     "date": "2026-12-05"
+  },
+  {
+    "member": "135",
+    "name": "メンバー135",
+    "series": "第2弾",
+    "title": "本当の豊かさは、地味に見える。豊かな人の7つの習慣",
+    "youtubeUrl": "https://www.youtube.com/watch?v=4lcM4l6Ffzo",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-06"
+  },
+  {
+    "member": "136",
+    "name": "メンバー136",
+    "series": "第2弾",
+    "title": "#3 巡りラジオ 人生は選び直せる。福岡３日間の気づき",
+    "youtubeUrl": "https://www.youtube.com/watch?v=nRXYwUePizc",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-06"
+  },
+  {
+    "member": "137",
+    "name": "メンバー137",
+    "series": "第2弾",
+    "title": "日本人が、いつも落ち着いている理由。心が軽くなる7つの習慣",
+    "youtubeUrl": "https://www.youtube.com/watch?v=V-k5r2Vwgzg",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-06"
+  },
+  {
+    "member": "138",
+    "name": "メンバー138",
+    "series": "第2弾",
+    "title": "職場で、なぜあなたがねらわれるのか。5つの目印と守り方",
+    "youtubeUrl": "https://www.youtube.com/watch?v=W-ulZ8UyOBQ",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-06"
+  },
+  {
+    "member": "139",
+    "name": "メンバー139",
+    "series": "第2弾",
+    "title": "にせものの友だち5つの目印。敵よりも深く傷つける理由",
+    "youtubeUrl": "https://www.youtube.com/watch?v=15NuFm0PCQ8",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-06"
   }
 ];
