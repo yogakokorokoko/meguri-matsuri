@@ -1231,5 +1231,41 @@ window.MEGURI_VIDEOS = [
     "youtubeUrl": "https://www.youtube.com/watch?v=15NuFm0PCQ8",
     "note": "YouTubeチャンネルから自動追加",
     "date": "2026-12-06"
+  },
+  {
+    "member": "140",
+    "name": "メンバー140",
+    "series": "第2弾",
+    "title": "巡り祭　ゲスト　わっかん(若山陽一郎)さん",
+    "youtubeUrl": "https://www.youtube.com/watch?v=MDcUOv6WUtg",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-07"
+  },
+  {
+    "member": "141",
+    "name": "メンバー141",
+    "series": "第2弾",
+    "title": "AI時代の生き方とは？2027年1番大切なたった一つのこと",
+    "youtubeUrl": "https://www.youtube.com/watch?v=7ptf7TSH2Wg",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-08"
+  },
+  {
+    "member": "142",
+    "name": "メンバー142",
+    "series": "第2弾",
+    "title": "頑張るほど忙しい。成果はどうだった？",
+    "youtubeUrl": "https://www.youtube.com/watch?v=YC9BIvi9kQg",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-08"
+  },
+  {
+    "member": "143",
+    "name": "メンバー143",
+    "series": "第2弾",
+    "title": "おもてなし役がひと声も喋らない？",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Va3cjStgE2w",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-08"
   }
 ];
