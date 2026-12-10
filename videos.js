@@ -1303,5 +1303,86 @@ window.MEGURI_VIDEOS = [
     "youtubeUrl": "https://www.youtube.com/watch?v=IozrY7OPSKk",
     "note": "YouTubeチャンネルから自動追加",
     "date": "2026-12-09"
+  },
+  {
+    "member": "148",
+    "name": "メンバー148",
+    "series": "第2弾",
+    "title": "2027年、頑張るだけの人生を卒業しませんか",
+    "youtubeUrl": "https://www.youtube.com/watch?v=i7cBpfEanXY",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-09"
+  },
+  {
+    "member": "149",
+    "name": "メンバー149",
+    "series": "第2弾",
+    "title": "頑張るほど忙しい。成果はどうだった？",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Q4gMt09WIgg",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-09"
+  },
+  {
+    "member": "150",
+    "name": "メンバー150",
+    "series": "第2弾",
+    "title": "ドブネズミの法則、怖い話",
+    "youtubeUrl": "https://www.youtube.com/watch?v=yxa4jfrsgTg",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-09"
+  },
+  {
+    "member": "151",
+    "name": "メンバー151",
+    "series": "第2弾",
+    "title": "何のために走っているんですか",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Orw2IsNjUtQ",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-09"
+  },
+  {
+    "member": "152",
+    "name": "メンバー152",
+    "series": "第2弾",
+    "title": "それがラットレースなんです",
+    "youtubeUrl": "https://www.youtube.com/watch?v=bIwF5dKndms",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-09"
+  },
+  {
+    "member": "153",
+    "name": "メンバー153",
+    "series": "第2弾",
+    "title": "私が本当に欲しかったのは成功そのものじゃなかった",
+    "youtubeUrl": "https://www.youtube.com/watch?v=D9hX3LLDvr4",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-09"
+  },
+  {
+    "member": "154",
+    "name": "メンバー154",
+    "series": "第2弾",
+    "title": "体が先です、100%",
+    "youtubeUrl": "https://www.youtube.com/watch?v=UQvPy-hFchk",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-09"
+  },
+  {
+    "member": "155",
+    "name": "メンバー155",
+    "series": "第2弾",
+    "title": "巡りはゼロサムじゃない",
+    "youtubeUrl": "https://www.youtube.com/watch?v=DrOMDjPjXd0",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-09"
+  },
+  {
+    "member": "156",
+    "name": "メンバー156",
+    "series": "第2弾",
+    "title": "人生で大切なものを失ったことがある",
+    "youtubeUrl": "https://www.youtube.com/watch?v=oDN21_ednIU",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-10"
   }
 ];
