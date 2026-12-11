@@ -1384,5 +1384,59 @@ window.MEGURI_VIDEOS = [
     "youtubeUrl": "https://www.youtube.com/watch?v=oDN21_ednIU",
     "note": "YouTubeチャンネルから自動追加",
     "date": "2026-12-10"
+  },
+  {
+    "member": "157",
+    "name": "メンバー157",
+    "series": "第2弾",
+    "title": "私、効率派の女でした。",
+    "youtubeUrl": "https://www.youtube.com/watch?v=xJL8KJ0n9XM",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-11"
+  },
+  {
+    "member": "158",
+    "name": "メンバー158",
+    "series": "第2弾",
+    "title": "誰とのご縁を深めたらいい？",
+    "youtubeUrl": "https://www.youtube.com/watch?v=8opEUMJ_RA8",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-11"
+  },
+  {
+    "member": "159",
+    "name": "メンバー159",
+    "series": "第2弾",
+    "title": "明日、気が変わってもいい？",
+    "youtubeUrl": "https://www.youtube.com/watch?v=eY4K4YxlxPc",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-11"
+  },
+  {
+    "member": "160",
+    "name": "メンバー160",
+    "series": "第2弾",
+    "title": "50人の人生がひとつの本屋に。",
+    "youtubeUrl": "https://www.youtube.com/watch?v=3p6XSorM4rg",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-11"
+  },
+  {
+    "member": "161",
+    "name": "メンバー161",
+    "series": "第2弾",
+    "title": "本屋を開いた日、棚はからっぽ。",
+    "youtubeUrl": "https://www.youtube.com/watch?v=5a2i04BqM1E",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-11"
+  },
+  {
+    "member": "162",
+    "name": "メンバー162",
+    "series": "第2弾",
+    "title": "なぜ多くの人は、自分の才能に気づけないのか。「見えないひも」の法則",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Oe4L30rJIwc",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-11"
   }
 ];
