@@ -1456,5 +1456,14 @@ window.MEGURI_VIDEOS = [
     "youtubeUrl": "https://www.youtube.com/watch?v=JgN2vDi5Q40",
     "note": "YouTubeチャンネルから自動追加",
     "date": "2026-12-12"
+  },
+  {
+    "member": "165",
+    "name": "メンバー165",
+    "series": "第2弾",
+    "title": "ひとりが好きな人は、なぜ狙われるのか。元気を奪う人が近づく10の理由",
+    "youtubeUrl": "https://www.youtube.com/watch?v=ktUo38IRctE",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-13"
   }
 ];
