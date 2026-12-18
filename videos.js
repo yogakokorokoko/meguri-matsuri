@@ -1492,5 +1492,23 @@ window.MEGURI_VIDEOS = [
     "youtubeUrl": "https://www.youtube.com/watch?v=wO45GB6nNyg",
     "note": "YouTubeチャンネルから自動追加",
     "date": "2026-12-16"
+  },
+  {
+    "member": "169",
+    "name": "メンバー169",
+    "series": "第2弾",
+    "title": "同じ一万円。使ったあとも、ずっと残るのはどっち?",
+    "youtubeUrl": "https://www.youtube.com/watch?v=3LawxnWDNLg",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-17"
+  },
+  {
+    "member": "170",
+    "name": "メンバー170",
+    "series": "第2弾",
+    "title": "潜在意識を動かす巡りの法則とは？",
+    "youtubeUrl": "https://www.youtube.com/watch?v=cBvuuUODWBs",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-17"
   }
 ];
