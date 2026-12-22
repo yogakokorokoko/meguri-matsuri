@@ -1510,5 +1510,14 @@ window.MEGURI_VIDEOS = [
     "youtubeUrl": "https://www.youtube.com/watch?v=cBvuuUODWBs",
     "note": "YouTubeチャンネルから自動追加",
     "date": "2026-12-17"
+  },
+  {
+    "member": "171",
+    "name": "メンバー171",
+    "series": "第2弾",
+    "title": "緊急LIVE｜年末年始、あなたと家族を詐欺から守る方法",
+    "youtubeUrl": "https://www.youtube.com/watch?v=i7w-T5EOvWE",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-22"
   }
 ];
