@@ -1555,5 +1555,14 @@ window.MEGURI_VIDEOS = [
     "youtubeUrl": "https://www.youtube.com/watch?v=m9NLTChy4-8",
     "note": "YouTubeチャンネルから自動追加",
     "date": "2026-12-24"
+  },
+  {
+    "member": "176",
+    "name": "メンバー176",
+    "series": "第2弾",
+    "title": "感じがいいのに、なぜか二回めの誘いが来ない人。本人だけが知らない4つの口ぐせ",
+    "youtubeUrl": "https://www.youtube.com/watch?v=etzB2vHOlPY",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-25"
   }
 ];
