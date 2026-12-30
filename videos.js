@@ -1672,5 +1672,122 @@ window.MEGURI_VIDEOS = [
     "youtubeUrl": "https://www.youtube.com/watch?v=SRNYZBGSPEI",
     "note": "YouTubeチャンネルから自動追加",
     "date": "2026-12-28"
+  },
+  {
+    "member": "189",
+    "name": "メンバー189",
+    "series": "第2弾",
+    "title": "お金が巡らない人って、何が違うんですか？ おみかんちゃんに聞いてみた",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Sq9Bc_uwsqM",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-28"
+  },
+  {
+    "member": "190",
+    "name": "メンバー190",
+    "series": "第2弾",
+    "title": "お金持ちって、朝なにしてますか？ おみかんちゃんに聞いてみた",
+    "youtubeUrl": "https://www.youtube.com/watch?v=YB-Ge1-UUac",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-28"
+  },
+  {
+    "member": "191",
+    "name": "メンバー191",
+    "series": "第2弾",
+    "title": "お金が貯まらない人って、何が違うんですか？ おみかんちゃんに聞いてみた",
+    "youtubeUrl": "https://www.youtube.com/watch?v=xBQ8CJ5RXEU",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-28"
+  },
+  {
+    "member": "192",
+    "name": "メンバー192",
+    "series": "第2弾",
+    "title": "なぜ黙って引く人ほど、巡りが良くなるのか？",
+    "youtubeUrl": "https://www.youtube.com/watch?v=R3Wys1oUy9Q",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-28"
+  },
+  {
+    "member": "193",
+    "name": "メンバー193",
+    "series": "第2弾",
+    "title": "2027年、干支でお金の巡りはここまで変わります",
+    "youtubeUrl": "https://www.youtube.com/watch?v=bXaVtxUDSR0",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-28"
+  },
+  {
+    "member": "194",
+    "name": "メンバー194",
+    "series": "第2弾",
+    "title": "2027年、お金に困らない生まれ年ベスト3はこれ",
+    "youtubeUrl": "https://www.youtube.com/watch?v=QO6aSZyHmbM",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-28"
+  },
+  {
+    "member": "195",
+    "name": "メンバー195",
+    "series": "第2弾",
+    "title": "年越しの財布に、これを1枚入れるだけ",
+    "youtubeUrl": "https://www.youtube.com/watch?v=mNMfBGbVggM",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-28"
+  },
+  {
+    "member": "196",
+    "name": "メンバー196",
+    "series": "第2弾",
+    "title": "2027年の金運財布、1位は黄色じゃありません",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Ly8ls-hIFN4",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-28"
+  },
+  {
+    "member": "197",
+    "name": "メンバー197",
+    "series": "第2弾",
+    "title": "お金が貯まる「お金持ちの部屋」すごい習慣6選",
+    "youtubeUrl": "https://www.youtube.com/watch?v=nGBhyFe1Q5g",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-28"
+  },
+  {
+    "member": "198",
+    "name": "メンバー198",
+    "series": "第2弾",
+    "title": "習慣1「朝5時に起きる」、先生ができてない",
+    "youtubeUrl": "https://www.youtube.com/watch?v=JknRTbkCdy4",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-28"
+  },
+  {
+    "member": "199",
+    "name": "メンバー199",
+    "series": "第2弾",
+    "title": "131人見てるのに、いいね6個",
+    "youtubeUrl": "https://www.youtube.com/watch?v=PG7nY3g2mbA",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-28"
+  },
+  {
+    "member": "200",
+    "name": "メンバー200",
+    "series": "第2弾",
+    "title": "2027年、お金が巡る家が年末に迎える3つのもの",
+    "youtubeUrl": "https://www.youtube.com/watch?v=UkOQ5Rz_uOk",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-29"
+  },
+  {
+    "member": "201",
+    "name": "メンバー201",
+    "series": "第2弾",
+    "title": "2027年お金の巡りが良くなる干支ランキングトップ10",
+    "youtubeUrl": "https://www.youtube.com/watch?v=VEurvMWKUoU",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-30"
   }
 ];
