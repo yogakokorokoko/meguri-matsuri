@@ -1789,5 +1789,14 @@ window.MEGURI_VIDEOS = [
     "youtubeUrl": "https://www.youtube.com/watch?v=VEurvMWKUoU",
     "note": "YouTubeチャンネルから自動追加",
     "date": "2026-12-30"
+  },
+  {
+    "member": "202",
+    "name": "メンバー202",
+    "series": "第2弾",
+    "title": "2027年 豊かさを巡らせる漢字60選",
+    "youtubeUrl": "https://www.youtube.com/watch?v=5Q6A_2QyKhU",
+    "note": "YouTubeチャンネルから自動追加",
+    "date": "2026-12-31"
   }
 ];
